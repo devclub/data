@@ -1,18 +1,20 @@
 [
   {
-    "num": 110,
+    "num": 111,
     "season": 2026,
-    "datetime": "2026-11-26T19:00:00+02:00",
+    "datetime": "2026-12-22T19:00:00+02:00",
     "place": {
-      "name": "Inbank", "loc": "https://maps.app.goo.gl/rbxqPxu7HRu4LSNE6",
-      "addr": "Niine 11, 2A floor (Kalamaja, Tallinn)", "url": "https://maps.app.goo.gl/rbxqPxu7HRu4LSNE6"
+      "addr": "Ahtri 6, Golden Gate, 10151 Tallinn, Estonia",
+      "loc": "https://maps.app.goo.gl/6ffkAiWvhcmehrDt8",
+      "name": "Wallester",
+      "url": "https://wallester.com/blog/company/a-new-home-for-a-new-era-wallester-opens-its-headquarters-in-tallinns-golden-gate"
     },
     "org": {
       "mod": [],
       "photo": []
     },
     "photo": [],
-    "event": "https://www.eventbrite.com/e/devclubee-110-thales-reis-sigrid-aljas-miguel-caron-tickets-2004838039545",
+    "event": "",
     "speeches": [
       {
         "org": {
@@ -24,33 +26,19 @@
         "youtube": [],
         "speakers": [
           {
-            "image": "thales-reis.jpg",
-            "names": {
-              "*": "Thales Reis"
-            },
-            "titles": {
-              "*": "Credit Risk & Compliance Tech Lead"
-            },
-            "url": ""
-          },
-          {
-            "image": "sigrid-aljas.jpg",
-            "names": {
-              "*": "Sigrid Aljas"
-            },
-            "titles": {
-              "*": "Head of Compliance"
-            },
-            "url": ""
+            "names": {"*": "Andrei Solntsev"},
+            "titles": {"*": "Software craftsman @ Codeborne"},
+            "url": "https://ee.linkedin.com/in/asolntsev",
+            "image": "asolntsev_2018.jpg"
           }
         ],
         "titles": {
-          "*": "When Geopolitics Hits Your API"
+          "*": "How to Build Your Own MCP Server and CLI"
         },
         "descr": {
           "*": [
-            "Compliance Demands Zero Risk, Product Demands Zero Friction—Engineering needs to Deliver Both",
-            "Building financial crime tooling isn’t just about integrating a watchlist API. It is about balancing low latency, minimizing false positives, and satisfying strict regulators. Join us as we break down how our product, compliance, and engineering teams bridged the gap between legal policy and distributed systems to build an in-house sanctions engine."
+            "If you have a tool (in my case, Selenide) and want to give those damn AI agents access to it, you can build a CLI or an MCP server. I ended up building both. In Java, no less.",
+            "We'll compare the pros and cons of both approaches, show how to use them, and walk through how to build your own."
           ]
         }
       },
@@ -64,22 +52,26 @@
         "youtube": [],
         "speakers": [
           {
-            "image": "mcaron.jpg",
+            "image": "victor-denisov.jpg",
             "names": {
-              "*": "Miguel Caron"
+              "*": "Victor Denisov"
             },
             "titles": {
-              "*": "GM and Chair of Bally's Estonia OU"
+              "*": "Founder @ Crocopliers"
             },
-            "url": "https://www.linkedin.com/in/miguelcaronceo/"
+            "url": "https://www.linkedin.com/in/victor-denisov/"
           }
         ],
         "titles": {
-          "*": "Generative Culture for Engineers (Westrum/Dora)"
+          "*": "\"I Can Build It\" Is No Longer a Career"
         },
         "descr": {
           "*": [
-            "Generative Culture is a way of working where information flows freely, problems come to the surface early, and failure is treated as something to learn from, not something to punish. Teams that work this way ship more often, recover from incidents faster and make better decisions, because the truth reaches the people who need it. For software engineers, that means blameless postmortems, honest design reviews and being able to say \"this date won't work\" without paying for it."
+            "With AI, almost anyone can build an app, a bot, or a small SaaS in a few days. So \"I can build it\" is no longer a career. \"I can get people to use it\" is. Most side projects never get past a handful of users, and that's the skill gap.",
+            "In this talk, I'll show how to promote a product from zero with no budget, using a small macOS app I built for myself that grew to its first 1,000 users without a cent spent on ads.",
+            "We'll go step by step: getting the first 10 users and their feedback, finding out what people actually do in your product, and which free channels really work (your own circle, social networks, SEO). I'll also explain why a side project is the cheapest gym for that skill, and how to start training without quitting your job.",
+            "Project: https://getmd.ma/",
+            "Company: https://www.crocopliers.com/"
           ]
         }
       }
